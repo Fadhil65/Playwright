@@ -12,13 +12,13 @@ with sync_playwright() as p:
 
     
     
-    email.fill('fadhilahalwi09@gmail.com')
+    email.fill('fadhil@gmail.com')
     
-    expect(email).to_have_value('fadhilahalwi09@gmail.com')
-    password.fill('father153')
+    expect(email).to_have_value('fadhil@gmail.com')
+    password.fill('test1234')
     btn_submit.click()
     expect(page.get_by_text("Welcome,")).to_be_visible(timeout=10000)
-    expect(page.get_by_text("fadhilahalwi09@gmail.com")).to_be_visible(timeout=10000)
+    expect(page.get_by_text("fadhil@gmail.com")).to_be_visible(timeout=10000)
     page.wait_for_timeout(3000)
 
 
