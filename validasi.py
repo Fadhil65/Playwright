@@ -52,4 +52,5 @@ with sync_playwright() as p:
     expect(welcome_text).to_be_visible()
     print(welcome_text.inner_text())
     page.wait_for_timeout(1000)
-                  
+
+    page.close()

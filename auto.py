@@ -21,6 +21,4 @@ with sync_playwright() as p:
     expect(page.get_by_text("fadhil@gmail.com")).to_be_visible(timeout=10000)
     page.wait_for_timeout(3000)
 
-
-
     page.close()
